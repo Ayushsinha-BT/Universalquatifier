@@ -1,0 +1,7 @@
+@import "tailwindcss";
+:root{--bg:#fff;--glow:#000;--fg:#08090d;--field:#0d0f17;--card:#0d0f17;--cardfg:#fff;--btn:linear-gradient(100deg,#eee,#777 45%,#000)}
+@media (prefers-color-scheme:dark){:root{--bg:#09090d;--glow:#e8e8e8;--fg:#fff;--field:#ffffff0f;--card:#ffffff0a;--cardfg:#fff;--btn:#141d33}}
+body{background:var(--bg);color:var(--fg);font-family:var(--font),sans-serif}
+.screen{min-height:100dvh;max-width:420px;margin:auto;padding:32px 24px;display:flex;flex-direction:column;align-items:center;gap:20px;background:radial-gradient(130% 42% at 50% 0,var(--glow),transparent 90%),var(--bg)}
+.btn{background:var(--btn);color:#fff;border-radius:99px;min-height:46px;padding:0 32px;font-weight:600;font-size:14px;box-shadow:0 6px 12px #0006;text-shadow:0 1px 3px #000}
+.btn:disabled{opacity:.8}
